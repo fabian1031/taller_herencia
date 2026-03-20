@@ -50,13 +50,13 @@ class Serie extends Contenido {
         return super.ficha() + " temporadas: " + this.temporadas + " total episodios " + this.totalEpisodios();
     }
 }
-let pelicula1 = new Pelicula("Inception", "Sci-fi", 2010, 148);
-let pelicula2 = new Pelicula("Batman", "Accion", 2022, 176);
-let pelicula3 = new Pelicula("Soul", "Animacion", 2020, 100);
+let pelicula1 = new Pelicula("Inception", " ciencia ficcion", 2010, 148);
+let pelicula2 = new Pelicula("Batman", "acion", 2022, 176);
+let pelicula3 = new Pelicula("Soul", "Aaimacion", 2020, 100);
 //====================================================//
-let serie1 = new Serie("The Boys", "Accion", 2019, 4);
-let serie2 = new Serie("Dark", "Suspenso", 2017, 3);
-let serie3 = new Serie("The Bear", "Drama", 2022, 2);
+let serie1 = new Serie("The Boys", "accion", 2019, 4);
+let serie2 = new Serie("Dark", "auspenso", 2017, 3);
+let serie3 = new Serie("The Bear", "drama", 2022, 2);
 
 serie1.registrarEpisodios(8);
 serie2.registrarEpisodios(8);
